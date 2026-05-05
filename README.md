@@ -179,7 +179,7 @@ Planned upgrades:
 
 ## 👨‍💻 Author
 
-**Manav Kumar**
+**Zahoor Ahmad Shiekh**
 
 Second Year / Academic Major Project — **Customer Churn Prediction System**
 
